@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-08)
+## Unreleased (2026-12-23)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`620d853`](https://github.com/stdlib-js/stdlib/commit/620d853cc6bb483a08a25a6278e0183e37002f89) - correct Node.js buffer support check in `net/disposable-http-server` [(#17773)](https://github.com/stdlib-js/stdlib/pull/17773)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`620d853`](https://github.com/stdlib-js/stdlib/commit/620d853cc6bb483a08a25a6278e0183e37002f89) - **fix:** correct Node.js buffer support check in `net/disposable-http-server` [(#17773)](https://github.com/stdlib-js/stdlib/pull/17773) _(by Ekansh Bansal, Athan Reines)_
 -   [`1d37742`](https://github.com/stdlib-js/stdlib/commit/1d377422ce4529834239ee78d6df959c7313956d) - **chore:** regenerate expired TLS test fixtures [(#14974)](https://github.com/stdlib-js/stdlib/pull/14974) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,8 +35,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
+-   Ekansh Bansal
 -   Philipp Burckhardt
 
 </section>
